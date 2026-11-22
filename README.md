@@ -1,4 +1,4 @@
-# A small application does login and registration
+# A small application do login and registration
 ## files name
-### 'login&regstration.js'
-### 'datadase.sql'
+### 'login&registration.js'
+### 'database.sql'
